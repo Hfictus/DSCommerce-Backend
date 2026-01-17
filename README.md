@@ -2,8 +2,10 @@
 
 [![NPM](https://img.shields.io/npm/l/react)]( https://github.com/Hfictus/dscommerce/blob/main/LICENSE)
 
+##Importante: no momento, a aplicação não está disponível para testes online (produção).
+
 ## Sobre o projeto:
-DSCommerce, criada no contexto do curso Java Spring Professional da DevSuperior, é uma aplicação back-end web que tem em seu escopo controle de acesso com autenticação e autorização.<br>
+DSCommerce, criada no contexto do curso Java Spring Professional da DevSuperior, é uma aplicação Backend web que tem em seu escopo controle de acesso com autenticação e autorização.<br>
 O projeto, de loja online, passou pelas etapas de teste e homologação local, bem como de implantação, estando disponível em produção.<br>
 Em DSCommerce, há três níveis de acesso que vão do público, sem necessidade de login, até aqueles vinculados aos perfis client e admin.<br>
 
@@ -14,16 +16,16 @@ JPA/Hibernate;<br>
 Maven.<br>
 <br>
 ## Implantação em produção:
-Back-end: Railway;<br>
+Backend: Railway;<br>
 Banco de dados: Postgresql.<br>
 <br>
 
 ## Layout Web:
-a ser acrescentado...<br>
+Ver repositório DSCommerce-Frontend<br>
 <br>
 
 ## Layout Mobile:
-a ser acrescentado...<br>
+Ver repositório DSCommerce-Frontend<br>
 <br>
 
 ## Modelos de domínio:
@@ -49,10 +51,10 @@ host/products/1  (busca de produto por id)<br>
 <br>
 ## Instruções para testes de homologação e produção:
 ### Homologação:
-Clonar o repositório dscommerce; ou, fazer o download do arquivo .zip.<br>
+Clonar o repositório DSCommerce-Backend; ou, fazer o download do arquivo .zip.<br>
 ### Para clonar repositório:
 ```bash
-git clone git@github.com:Hfictus/dscommerce.git
+git clone git@github.com:Hfictus/DSCommerce-Backend.git
 ```
 
 ### Perfis de test e dev:
@@ -60,7 +62,7 @@ Configurar perfil de test ou dev em application.properties, na variável APP_PRO
 Para APP_PROFILE:test:<br>
 Acesso ao banco de dados H2 com a aplicação executando na IDE:<br>
 http://localhost:8080/h2-console<br>
-As tabelas acessadas pelo H2 são automaticamente geradas por meio de ORM e o seed é efetuado a partir do arquivo iimport.sql.<br>
+As tabelas acessadas pelo H2 são automaticamente geradas por meio de ORM e o seed é efetuado a partir do arquivo import.sql.<br>
 Para testes com o Postman, ver a partir do tópico “Testes de requisição no Postman”.<br>
 <br>
 ### Para APP_PROFILE:dev:
@@ -97,7 +99,7 @@ Recomenda-se começar os testes pelo usuário maria@gmail.com, seguindo-se a ord
 GET  | Categories (lista de categorias)<br>
 GET  | products (lista paginada de produtos)<br>
 GET  | productbyid (busca de produto por id)<br>
-Obs.: se qualquer usuário anônimo tentar realizar requisição para a qual não tem autorização, há o retorno do código 401, indicando que o login não foi efetuado.<br>
+Obs.: se qualquer usuário anônimo tentar realizar requisição sem estar autenticado, há o retorno do código 401, indicando que o login não foi efetuado.<br>
 <br>
 
 ### Acessos permitidos ao usuário com perfil CLIENT (login ok):
