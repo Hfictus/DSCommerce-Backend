@@ -1,13 +1,13 @@
-# DSCommerce
+# DSCommerce-Backend
 
 [![NPM](https://img.shields.io/npm/l/react)]( https://github.com/Hfictus/dscommerce/blob/main/LICENSE)
 
-##Importante: no momento, a aplicação não está disponível para testes online (produção).
+## Importante: no momento, a aplicação não está disponível para testes online (produção).
 
 ## Sobre o projeto:
-DSCommerce, criada no contexto do curso Java Spring Professional da DevSuperior, é uma aplicação Backend web que tem em seu escopo controle de acesso com autenticação e autorização.<br>
-O projeto, de loja online, passou pelas etapas de teste e homologação local, bem como de implantação, estando disponível em produção.<br>
-Em DSCommerce, há três níveis de acesso que vão do público, sem necessidade de login, até aqueles vinculados aos perfis client e admin.<br>
+DSCommerce-Backend, criada no contexto do curso Java Spring Professional da DevSuperior, é uma aplicação Backend web que tem em seu escopo controle de acesso com autenticação e autorização.<br>
+O projeto, de loja online, passou pelas etapas de teste e homologação local, bem como de implantação, chegando a ficar disponível em produção.<br>
+Em DSCommerce-Backend, há três níveis de acesso que vão do público, sem necessidade de login, até aqueles vinculados aos perfis client e admin.<br>
 
 ## Tecnologias utilizadas:
 Java;<br>
@@ -58,7 +58,7 @@ git clone git@github.com:Hfictus/DSCommerce-Backend.git
 ```
 
 ### Perfis de test e dev:
-Configurar perfil de test ou dev em application.properties, na variável APP_PROFILE.<br>
+Configurar perfil de test, ou dev, em application.properties, na variável APP_PROFILE.<br>
 Para APP_PROFILE:test:<br>
 Acesso ao banco de dados H2 com a aplicação executando na IDE:<br>
 http://localhost:8080/h2-console<br>
@@ -122,7 +122,7 @@ POST | Login (efetuar login)<br>
 Acesso a todas as requisições apresentadas.<br>
 <br>
 
-Além das exceções 401 e 403, há a 422 para os casos de tentativa de atualização ou criação de um produto que tenha valores não positivos para “price”, e “name” vazio ou com menos de 3 e mais de 80 caracteres.<br>
+Além das exceções 401 e 403, há a 422 para os casos de tentativa de atualização ou criação de um produto que tenha valores não positivos para “price”, e “name” vazio ou com menos de 3, ou mais de 80 caracteres.<br>
 
 ## Autor:<br>
 Gerson Klauck (Hfictus)
